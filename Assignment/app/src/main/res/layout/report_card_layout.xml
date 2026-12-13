@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        android:layout_margin="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/std_pic"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="#C0C0C0"
+                    android:src="@android:drawable/ic_menu_gallery"
+                    android:padding="16dp"
+                    android:scaleType="fitCenter"
+                    android:layout_marginEnd="16dp"
+                    android:contentDescription="Student Picture"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/report_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Student Name"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"/>
+
+                    <TextView
+                        android:id="@+id/report_department"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Department"
+                        android:textSize="18sp"
+                        android:textColor="#666666"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/table_border"> <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView style="@style/ReportCardHeaderCell" android:text="Subject"/>
+                <TextView style="@style/ReportCardHeaderCell" android:text="Total"/>
+                <TextView style="@style/ReportCardHeaderCell" android:text="Obtain"/>
+                <TextView style="@style/ReportCardHeaderCell" android:text="%"/>
+            </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView style="@style/ReportCardCell" android:text="MAD"/>
+                    <TextView style="@style/ReportCardCell" android:text="100"/>
+                    <TextView android:id="@+id/subject_1_obtain" style="@style/ReportCardCell"/>
+                    <TextView android:id="@+id/subject_1_perc" style="@style/ReportCardCell"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView style="@style/ReportCardCell" android:text="Database"/>
+                    <TextView style="@style/ReportCardCell" android:text="100"/>
+                    <TextView android:id="@+id/subject_2_obtain" style="@style/ReportCardCell"/>
+                    <TextView android:id="@+id/subject_2_perc" style="@style/ReportCardCell"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView style="@style/ReportCardCell" android:text="English"/>
+                    <TextView style="@style/ReportCardCell" android:text="100"/>
+                    <TextView android:id="@+id/subject_3_obtain" style="@style/ReportCardCell"/>
+                    <TextView android:id="@+id/subject_3_perc" style="@style/ReportCardCell"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="continue The Cards"
+        android:paddingTop="8dp"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:textColor="#999999"/>
+
+</LinearLayout>

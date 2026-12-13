@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F3F4F6">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView android:text="New Employee" android:textSize="24sp" android:layout_marginBottom="24dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/et_first_name" android:hint="First Name" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_last_name" android:hint="Last Name" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_email" android:hint="Email" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_phone" android:hint="Phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_job_id" android:hint="Job ID (e.g. IT_PROG)" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_salary" android:hint="Salary" android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/et_dept_id" android:hint="Dept ID (e.g. 60)" android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFF" android:padding="12dp" android:layout_marginBottom="24dp"/>
+        <Button android:id="@+id/btn_save" android:text="Save" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
