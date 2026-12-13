@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Assignment</string>
+
+    <string-array name="departments_array">
+        <item>Computer Science</item>
+        <item>Software Engineering</item>
+        <item>Business</item>
+        <item>Arts</item>
+        <item>Electrical Engineering</item>
+    </string-array>
+</resources>

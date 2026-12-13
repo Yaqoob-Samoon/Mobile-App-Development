@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_color">#3D8D7A</color> <!-- Deep teal -->
+    <color name="text_primary">#1E1E1E</color> <!-- Strong contrast -->
+    <color name="text_secondary">#555555</color>
+    <color name="background_light">#FBFFE4</color> <!-- Soft off-white green tone -->
+
+    <!-- Accent Colors -->
+    <color name="accent_color">#A3D1C6</color> <!-- Aqua tint -->
+    <color name="success_green">#B3D8A8</color> <!-- Fresh mint green -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Theme Shades -->
+    <color name="primary_light">#A3D1C6</color> <!-- Light teal -->
+    <color name="primary_dark">#2E6F61</color> <!-- Deeper teal tone -->
+    <color name="secondary_color">#A3D1C6</color> <!-- Soft aqua tone -->
+
+    <!-- Table & Borders -->
+    <color name="table_header_bg">#E8F7E9</color> <!-- Very light mint background -->
+    <color name="table_border">#CDE5D4</color> <!-- Subtle mint border -->
+
+    <!-- Status Colors -->
+    <color name="danger_red">#E57373</color>
+    <color name="warning_yellow">#FFD180</color>
+</resources>

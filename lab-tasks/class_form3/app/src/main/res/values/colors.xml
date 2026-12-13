@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom Voting App Colors - New Vibrant Palette -->
+    <color name="cream_yellow">#FFD700</color> <!-- A bright, golden yellow -->
+    <color name="olive_green">#9ACD32</color>  <!-- A lively, yellow-green -->
+    <color name="moss_green">#2E8B57</color>   <!-- A rich, sea green -->
+    <color name="forest_green">#006400</color>  <!-- A deep, dark green -->
+</resources>

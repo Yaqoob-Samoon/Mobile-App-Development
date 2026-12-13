@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@color/moss_green"
+    android:layout_marginVertical="4dp">
+
+    <TextView
+        android:id="@+id/text_voter_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voter Name"
+        android:textSize="18sp"
+        android:textColor="@color/cream_yellow"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/text_voter_cnic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CNIC: 12345-1234567-1"
+        android:textColor="@color/white"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/text_voter_party"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Party: Independent"
+        android:textColor="@color/white"
+        android:textSize="14sp"/>
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom Voting App Colors -->
+    <color name="cream_yellow">#F0E491</color>
+    <color name="olive_green">#BBC863</color>
+    <color name="moss_green">#658C58</color>
+    <color name="forest_green">#31694E</color>
+</resources>

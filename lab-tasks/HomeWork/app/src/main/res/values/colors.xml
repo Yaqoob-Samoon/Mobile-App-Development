@@ -1,0 +1,14 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="design_default_color_primary">#6200EE</color>
+    <color name="design_default_color_primary_dark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Extra colors -->
+    <color name="bg_gradient_start">#4C4177</color>
+    <color name="bg_gradient_end">#2A5470</color>
+    <color name="card_color">#FFFFFF</color>
+    <color name="result_bg_color">#E3F2FD</color>
+</resources>

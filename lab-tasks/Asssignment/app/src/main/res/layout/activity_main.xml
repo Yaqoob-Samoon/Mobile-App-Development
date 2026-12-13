@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Information Form"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/ivProfilePic"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:scaleType="centerCrop"
+            android:background="#eee"/>
+
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Image"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Student Name"
+                android:inputType="textPersonName"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Department"
+            android:layout_marginTop="8dp"/>
+        <Spinner
+            android:id="@+id/spinnerDepartment"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/departments_array"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Subjects (Total Marks: 100)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <EditText android:id="@+id/etSub1Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 1 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub1Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <EditText android:id="@+id/etSub2Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 2 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub2Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <EditText android:id="@+id/etSub3Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 3 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub3Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <EditText android:id="@+id/etSub4Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 4 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub4Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <EditText android:id="@+id/etSub5Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 5 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub5Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="16dp">
+            <EditText android:id="@+id/etSub6Name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="Subject 6 Name" android:inputType="text"/>
+            <EditText android:id="@+id/etSub6Marks" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Obtained" android:inputType="number"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit and View Results"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
