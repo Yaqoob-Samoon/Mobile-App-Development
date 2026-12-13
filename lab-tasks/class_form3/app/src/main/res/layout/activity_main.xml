@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_green"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Voter Registration"
+        android:textAlignment="center"
+        android:textColor="@color/cream_yellow"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- The ScrollView now wraps only the input fields -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/edt_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Full Name"
+                android:inputType="textPersonName"
+                android:textColor="@color/white"
+                android:textColorHint="@color/olive_green" />
+
+            <EditText
+                android:id="@+id/edt_cnic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="CNIC (e.g., 12345-1234567-1)"
+                android:inputType="number"
+                android:textColor="@color/white"
+                android:textColorHint="@color/olive_green" />
+
+            <EditText
+                android:id="@+id/edt_age"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Age"
+                android:inputType="number"
+                android:textColor="@color/white"
+                android:textColorHint="@color/olive_green" />
+
+            <Spinner
+                android:id="@+id/sp_gender"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp" />
+
+            <Spinner
+                android:id="@+id/sp_province"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp" />
+
+            <Spinner
+                android:id="@+id/sp_city"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/edt_electoral_area"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Electoral Area (e.g., NA-241)"
+                android:inputType="text"
+                android:textColor="@color/white"
+                android:textColorHint="@color/olive_green" />
+
+            <Spinner
+                android:id="@+id/sp_political_party"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/edt_contact_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contact Number"
+                android:inputType="phone"
+                android:textColor="@color/white"
+                android:textColorHint="@color/olive_green" />
+
+            <CheckBox
+                android:id="@+id/chk_first_time_voter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="First-time Voter"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btn_register"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/moss_green"
+                android:text="Register"
+                android:textColor="@color/cream_yellow" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Registered Voters"
+        android:textColor="@color/cream_yellow"
+        android:textSize="18sp" />
+
+    <!-- Increased ListView height to make it more functional -->
+    <ListView
+        android:id="@+id/voter_list"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

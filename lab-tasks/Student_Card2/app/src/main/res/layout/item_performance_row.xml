@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:orientation="horizontal"
+    android:background="@drawable/table_row_selector"
+    android:gravity="center_vertical"
+    android:weightSum="4">
+
+    <!-- Subject Name (Left-aligned for readability) -->
+    <TextView
+        android:id="@+id/tv_subject_row"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.6"
+        android:text="Data Structures"
+        android:gravity="start|center_vertical"
+        android:paddingStart="12dp"
+        android:textColor="@color/text_primary"
+        android:textAppearance="@style/TextAppearance.Material3.LabelMedium" />
+
+    <!-- Total Marks -->
+    <TextView
+        android:id="@+id/tv_total_marks_row"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:text="100"
+        android:gravity="center"
+        android:textColor="@color/text_secondary"
+        android:textAppearance="@style/TextAppearance.Material3.LabelSmall" />
+
+    <!-- Obtained Marks (Bold and Success Green) -->
+    <TextView
+        android:id="@+id/tv_obtained_marks_row"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:text="85"
+        android:gravity="center"
+        android:textColor="@color/success_green"
+        android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+        android:textStyle="bold" />
+
+    <!-- Percentage (Primary Color, Distinct) -->
+    <TextView
+        android:id="@+id/tv_percentage_row"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:text="85.0%"
+        android:gravity="center"
+        android:textColor="@color/primary_color"
+        android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+        android:textStyle="bold" />
+</LinearLayout>

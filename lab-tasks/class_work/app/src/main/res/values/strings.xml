@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ListSpinnerExample</string>
+
+    <string-array name="categories">
+        <item>Colors</item>
+        <item>Fruits</item>
+        <item>Animals</item>
+    </string-array>
+
+    <string-array name="colors_array">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Blue</item>
+        <item>Yellow</item>
+    </string-array>
+
+    <string-array name="fruits_array">
+        <item>Apple</item>
+        <item>Banana</item>
+        <item>Orange</item>
+        <item>Mango</item>
+    </string-array>
+
+    <string-array name="animals_array">
+        <item>Cat</item>
+        <item>Dog</item>
+        <item>Elephant</item>
+        <item>Lion</item>
+    </string-array>
+</resources>

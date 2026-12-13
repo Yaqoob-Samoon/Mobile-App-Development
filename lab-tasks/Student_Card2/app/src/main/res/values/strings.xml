@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Student_Card</string>
+    <string-array name="department_array">
+        <item>Computer Science</item>
+        <item>Electrical Engineering</item>
+        <item>Business Administration</item>
+        <item>Arts &amp; Humanities</item>
+    </string-array>
+</resources>

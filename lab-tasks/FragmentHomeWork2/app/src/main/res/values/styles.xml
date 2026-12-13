@@ -1,0 +1,12 @@
+<resources>
+    <style name="OperatorButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
